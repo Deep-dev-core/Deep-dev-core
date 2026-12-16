@@ -12,6 +12,7 @@
 
 - 💻 Aspiring software engineer who loves solving problems and building things
 - 🧠 Sharpening problem-solving skills daily: **[daily-dsa-practice](https://github.com/Deep-dev-core/daily-dsa-practice)**
+- 🏗️ Learning system design in public: **[system-design-journey](https://github.com/Deep-dev-core/system-design-journey)**
 - 🌍 Exploring and contributing to **open source**
 - 🌱 Always learning new tools, technologies and ways of thinking
 - 🤝 Open to collaborating on interesting projects
@@ -19,6 +20,7 @@
 ## 🎯 Currently Focused On
 
 - Data Structures & Algorithms
+- System Design
 - Open source contributions
 - Writing clean, readable code
 
