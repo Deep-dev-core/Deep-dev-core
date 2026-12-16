@@ -2,7 +2,7 @@
 
 # Hi, I'm Deep Raj Singh 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Java+Developer+in+the+making+%E2%98%95;Solving+one+DSA+problem+every+day;Consistency+%3E+Motivation)](https://github.com/Deep-dev-core)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Software+Engineer+in+the+making;Always+learning%2C+always+building;Open+source+enthusiast;Consistency+%3E+Motivation)](https://github.com/Deep-dev-core)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Deep-dev-core&color=36bcf7&style=flat-square&label=Profile+Views)
 
@@ -10,18 +10,17 @@
 
 ## 🚀 About Me
 
-- 🧠 Learning **Data Structures & Algorithms** in **Java**, one problem a day
-- 🔭 Working on **[daily-dsa-practice](https://github.com/Deep-dev-core/daily-dsa-practice)**: 300+ problems from basics to advanced
-- 🌱 Roadmap: Arrays → Strings → Recursion → Linked List → Trees → Graphs → DP
-- 🎯 Goal: become strong at problem solving and crack coding interviews
+- 💻 Aspiring software engineer who loves solving problems and building things
+- 🧠 Sharpening problem-solving skills daily: **[daily-dsa-practice](https://github.com/Deep-dev-core/daily-dsa-practice)**
+- 🌍 Exploring and contributing to **open source**
+- 🌱 Always learning new tools, technologies and ways of thinking
+- 🤝 Open to collaborating on interesting projects
 
-## 🛠️ Tech Stack
+## 🎯 Currently Focused On
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+- Data Structures & Algorithms
+- Open source contributions
+- Writing clean, readable code
 
 ## 📊 GitHub Stats
 
@@ -40,3 +39,9 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Deep-dev-core/Deep-dev-core/output/github-snake-dark.svg" />
   <img alt="contribution snake" src="https://raw.githubusercontent.com/Deep-dev-core/Deep-dev-core/output/github-snake.svg" />
 </picture>
+
+<div align="center">
+
+⭐ *"Learn every day, build every day."*
+
+</div>
